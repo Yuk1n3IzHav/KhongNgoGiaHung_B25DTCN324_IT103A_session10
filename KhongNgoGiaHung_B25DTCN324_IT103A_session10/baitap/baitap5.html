@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #F4F4F4;
+        }
+
+        .title {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .row {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 0 40px;
+            max-width: 900px;
+            margin: 0 auto 30px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 18px;
+            text-align: center;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px 10px 5px;
+            font-size: 16px;
+        }
+
+        .price {
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .big {
+            flex: 4;
+        }
+
+        .small {
+            flex: 2;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 class="title">Món Nổi Bật Hôm Nay</h2>
+    <div class="row top">
+        <div class="card big">
+            <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwj4GvY27JAvuzIUp6LBpQfn9ctHAtVRunJ-IcXl-EoquqovOk" alt="Grilled Wagyu Beef Tenderloin">
+            <h3>Grilled Wagyu Beef Tenderloin</h3>
+            <p class="price">1.200.000 ₫</p>
+        </div>
+
+        <div class="card small">
+            <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQleta3Gejn_TWLTGa1YOuFBiG_M2RI1MGTpsQJNRT-xiErosWT" alt="Seared Scallops">
+            <h3>Seared Scallops</h3>
+            <p class="price">320.000 ₫</p>
+        </div>
+
+        <div class="card small">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmGjbzyKsqdy7q6XMMilP9tDi5fFKqjtlZhbaXtOeIc8qQjO2H" alt="Truffle Deviled Eggs">
+            <h3>Truffle Deviled Eggs</h3>
+            <p class="price">180.000 ₫</p>
+        </div>
+    </div>
+
+    <div class="row bottom">
+        <div class="card big">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcb6Li7p626MAgnzAFZiPgaoIq3IC1L8uQxCiKzxkN9nO42teC" alt="Lobster Bisque">
+            <h3>Lobster Bisque</h3>
+            <p class="price">420.000 ₫</p>
+        </div>
+
+        <div class="card big">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiUtxda_hukhxBXafbikLR-q27JtmPSye4Fy77bvoxWqfsbQFc" alt="Pan-Seared Foie Gras">
+            <h3>Pan-Seared Foie Gras</h3>
+            <p class="price">580.000 ₫</p>
+        </div>
+    </div>
+</body>
+
+</html>

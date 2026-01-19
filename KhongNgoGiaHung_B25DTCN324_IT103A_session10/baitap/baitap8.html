@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Restaurant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Playfair Display, serif;
+        }
+
+        .header {
+            background: #1e1e1e;
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .logo {
+            color: #d4af37;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .header a {
+            color: #fff;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .hero {
+            height: 400px;
+            position: relative;
+        }
+
+        .hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(50%);
+        }
+
+        .hero-content {
+            position: absolute;
+            color: #fff;
+            text-align: center;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: #ffffffc1;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #d4af37;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .featured {
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .featured h2 {
+            font-size: 30px;
+        }
+
+        .line {
+            width: 60px;
+            height: 3px;
+            background: #d4af37;
+            margin: 15px auto 40px;
+        }
+
+        .food-list {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .food-card {
+            width: 200px;
+            height: 250px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+            position: relative;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            color: white;
+            text-align: center;
+
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease;
+        }
+
+        .food-card:hover {
+            transform: scale(1.1);
+        }
+
+        .food-card:hover .overlay {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .about {
+            background: #1e1e1e;
+            color: #ddd;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+
+        .footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">Gourmet</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="bda3e7d064464cd7f2c9fc4b4ee5de38890ed225.jpg" alt="Nhà Hàng La Belle Époque">
+        <div class="hero-content">
+            <h1>Trải Nghiệm Ẩm Thực Đỉnh Cao</h1>
+            <p>
+                Những món ăn tinh tế được chế biến từ nguyên liệu tươi ngon nhất,<br>
+                mang đến hương vị khó quên cho thực khách.
+            </p>
+            <a href="#" class="btn">Khám Phá Menu</a>
+        </div>
+    </section>
+
+    <section class="featured">
+        <h2>Món Ăn Nổi Bật</h2>
+        <div class="line"></div>
+
+        <div class="food-list">
+            <div class="food-card">
+                <img src="https://web.webio.vn/36/wp-content/uploads/sites/36/2022/07/project-image-1-300x220.webp">
+                <div class="overlay">
+                    <h3>Buffet</h3>
+                    <p>Mô tả</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWNdrHD-yJ6oAIsoN_R5wvVfjTH83zViyZSyg7IyFS4CPAUPej">
+                <div class="overlay">
+                    <h3>Steak rites</h3>
+                    <p>Mô tả</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://file.hstatic.net/1000166699/file/tom_nuong_4_vi_0467495aaaf749dd92d485a8e185f1a8_grande.jpg">
+                <div class="overlay">
+                    <h3>Alaskan Lobster</h3>
+                    <p>Mô tả</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt-awX-ehxL3vVeNn0v8l2roJEgKpd4ymcgHwE4xiDUJPvrLl6">
+                <div class="overlay">
+                    <h3>Steak</h3>
+                    <p>Mô tả</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>Về Chúng Tôi</h2>
+        <p>
+            Nhà hàng Gourmet là nơi hội tụ c    ủa nghệ thuật ẩm thực và sự tinh tế.
+            Với đội ngũ đầu bếp giàu kinh nghiệm và niềm đam mê bất tận,
+            chúng tôi mang đến những món ăn không chỉ ngon miệng mà còn
+            là một trải nghiệm thị giác và cảm xúc đáng nhớ.
+        </p>
+    </section>
+
+    <footer class="footer">
+        © 2025 Nhà Hàng Gourmet. Tất cả quyền được bảo lưu.
+    </footer>
+</body>
+
+</html>

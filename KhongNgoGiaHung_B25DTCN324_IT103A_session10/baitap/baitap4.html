@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Xây dựng menu món ăn với việc sử dụng Flex-wrap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .card {
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card p {
+            font-weight: bold;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gallery">
+        <div class="card">
+            <img src="https://images.pexels.com/photos/808941/pexels-photo-808941.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="">
+            <p>Macaroons</p>
+        </div>
+        <div class="card">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/42/4b/e9/karon-burger-and-beers.jpg?w=500&h=-1&s=1" alt="">
+            <p>Hamburger and Fries</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9O2nGuVtXyDCZBgggEV-wf7juWj5ixOwhohooRmBgzwbLz80J" alt="">
+            <p>Basil Leaves and Avocado on Sliced Bread</p>
+        </div>
+        <div class="card">
+            <img src="https://prod-cdn.pharmacity.io/blog-2025/0e493cf75f666fa2a8e230b16bb4f2d51736652700.jpg" alt="">
+            <p>Grilled Meat</p>
+        </div>
+        <div class="card">
+            <img src="https://cagiongtruongphat.com/FileStorage/Article/Thumbnail/mon-ca%20(2)_1683088832.jpg" alt="">
+            <p>Fish</p>
+        </div>
+        <div class="card">
+            <img src="https://kenh14cdn.com/zoom/594_371/2018/11/30/beef-cooking-delicious-769289-1200x800-15435506680921439945003-crop-15435506781511492271033.jpg" alt="">
+            <p>Steak</p>
+        </div>
+    </div>
+</body>
+
+</html>
